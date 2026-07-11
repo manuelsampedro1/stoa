@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stoa Support</title>
+  <meta name="description" content="Help, privacy, and verified sources for Stoa: Temple of Discipline.">
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #11100e; color: #f6f0e5; font: 17px -apple-system, BlinkMacSystemFont, sans-serif; }
+    body::before { content: ""; position: fixed; inset: 0; pointer-events: none; background: radial-gradient(circle at 50% -10%, #4a2c0f 0, transparent 42%); opacity: .72; }
+    main { position: relative; max-width: 760px; margin: 0 auto; padding: 88px 24px 112px; }
+    .mark { width: 54px; height: 54px; display: grid; place-items: center; border: 1px solid #9c6a31; border-radius: 50% 50% 45% 45%; color: #f3b95f; font-size: 28px; margin-bottom: 30px; }
+    h1 { font: 600 clamp(46px, 9vw, 72px) ui-serif, Georgia, serif; letter-spacing: -.035em; margin: 0 0 12px; }
+    h2 { font: 600 27px ui-serif, Georgia, serif; margin: 0 0 14px; }
+    p, li { color: #c9c2b5; line-height: 1.65; }
+    .lead { max-width: 560px; font-size: 20px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; margin: 48px 0; }
+    .card { padding: 24px; border: 1px solid #3e3931; border-radius: 22px; background: rgba(37, 34, 29, .76); }
+    .card p { margin-bottom: 0; }
+    section { border-top: 1px solid #39342d; padding-top: 34px; margin-top: 46px; }
+    a { color: #fff; text-underline-offset: 4px; }
+    footer { margin-top: 64px; color: #8d867a; font-size: 14px; }
+  </style>
+</head>
+<body><main>
+  <div class="mark" aria-hidden="true">♨</div>
+  <h1>Stoa</h1>
+  <p class="lead">A private daily discipline ritual for iPhone. This page covers purchases, reminders, iCloud Duel, privacy, and the original Stoic sources used in the app.</p>
+
+  <div class="grid">
+    <article class="card">
+      <h2>Restore a purchase</h2>
+      <p>Open Stoa, tap Settings, then Restore purchases. Confirm that the iPhone uses the same Apple ID that made the purchase.</p>
+    </article>
+    <article class="card">
+      <h2>Manage a subscription</h2>
+      <p>Open Stoa, tap Settings, then Manage subscription. Apple handles billing, cancellation, and refunds.</p>
+    </article>
+    <article class="card">
+      <h2>Morning reminder</h2>
+      <p>Stoa schedules one local reminder at 8:15. If it is off, check iPhone Settings, Notifications, Stoa.</p>
+    </article>
+    <article class="card">
+      <h2>30-day Duel</h2>
+      <p>Both people need iCloud Drive. A Duel is private to the two invited participants. Stoa continues in solo mode if iCloud is unavailable.</p>
+    </article>
+  </div>
+
+  <section>
+    <h2>Your journal stays private</h2>
+    <p>Ritual history and journal entries are stored on the device. Stoa has no advertising SDKs or third-party analytics. Read the full <a href="privacy.html">privacy policy</a>.</p>
+  </section>
+
+  <section>
+    <h2>Verified sources</h2>
+    <p>The 120 passages in Stoa are checked against public-domain editions. The app links each passage back to its source.</p>
+    <ul>
+      <li><a href="https://www.gutenberg.org/ebooks/6920">Marcus Aurelius, Meditations, George Long translation</a></li>
+      <li><a href="https://www.gutenberg.org/ebooks/10661">Epictetus, Discourses, George Long translation</a></li>
+      <li><a href="https://en.wikisource.org/wiki/Moral_letters_to_Lucilius">Seneca, Moral Letters to Lucilius, Richard M. Gummere translation</a></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Still stuck?</h2>
+    <p>Include your iOS version, Stoa version, and the exact step that failed. Never send an Apple ID password or payment details.</p>
+    <p><a href="https://github.com/manuelsampedro1/stoa/issues/new">Contact Stoa support</a></p>
+  </section>
+
+  <footer>Stoa: Temple of Discipline. Built for iPhone.</footer>
+</main></body>
+</html>
